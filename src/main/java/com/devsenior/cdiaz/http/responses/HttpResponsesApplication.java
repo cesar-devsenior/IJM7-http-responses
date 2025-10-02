@@ -1,4 +1,4 @@
-package com.devsenior.cdiaz.http_responses;
+package com.devsenior.cdiaz.http.responses;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

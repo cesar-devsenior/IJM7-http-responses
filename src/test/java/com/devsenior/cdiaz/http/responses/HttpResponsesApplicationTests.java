@@ -1,4 +1,4 @@
-package com.devsenior.cdiaz.http_responses;
+package com.devsenior.cdiaz.http.responses;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
